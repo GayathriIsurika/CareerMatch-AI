@@ -1,0 +1,123 @@
+
+{
+    "programming_languages": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Dart",
+        "Kotlin",
+        "C",
+        "C++",
+        "C#",
+        "PHP",
+        "Go",
+        "Rust",
+        "Swift"
+    ],
+    "frontend_development": [
+        "HTML",
+        "CSS",
+        "React",
+        "React.js",
+        "Next.js",
+        "Angular",
+        "Vue.js",
+        "Tailwind CSS",
+        "Bootstrap"
+    ],
+    "backend_development": [
+        "Node.js",
+        "Express.js",
+        "Django",
+        "Flask",
+        "FastAPI",
+        "Spring Boot",
+        "Laravel",
+        "REST API",
+        ".NET"
+    ],
+    "mobile_development": [
+        "Flutter",
+        "Android",
+        "Android Studio",
+        "React Native",
+        "Jetpack Compose",
+        "iOS"
+    ],
+    "databases": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "SQLite",
+        "Firebase",
+        "Firestore",
+        "Redis",
+        "Oracle Database",
+        "Supabase"
+    ],
+    "ai_and_data_science": [
+        "Machine Learning",
+        "Deep Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Natural Language Processing",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch",
+        "Matplotlib",
+        "OpenCV",
+        "Streamlit"
+    ],
+    "devops_and_cloud": [
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "CI/CD",
+        "Linux",
+        "Jenkins"
+    ],
+    "software_testing": [
+        "Software Testing",
+        "Manual Testing",
+        "Automation Testing",
+        "Unit Testing",
+        "Integration Testing",
+        "Selenium",
+        "Cypress",
+        "Postman",
+        "JUnit",
+        "Pytest",
+        "API Testing"
+    ],
+    "ui_ux_design": [
+        "Figma",
+        "Adobe XD",
+        "UI Design",
+        "UX Design",
+        "Prototyping",
+        "Wireframing",
+        "User Research",
+        "Usability Testing"
+    ],
+    "software_engineering": [
+        "OOP",
+        "Object Oriented Programming",
+        "Data Structures",
+        "Algorithms",
+        "Agile",
+        "Scrum",
+        "SDLC",
+        "Design Patterns",
+        "Microservices",
+        "Problem Solving"
+    ]
+}

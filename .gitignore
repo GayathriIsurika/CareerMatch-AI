@@ -5,3 +5,6 @@ __pycache__/
 .vscode/
 uploads/
 *.db
+sample_resume.pdf
+sample.txt
+uploads/
